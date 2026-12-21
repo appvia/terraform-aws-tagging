@@ -159,7 +159,7 @@ data "aws_iam_policy_document" "permissions" {
 ## Lambda function that used to handle the aws config rule
 module "lambda_function" {
   source  = "terraform-aws-modules/lambda/aws"
-  version = "8.13.3"
+  version = "8.13.4"
 
   function_name = var.lambda_name
   function_tags = var.tags
